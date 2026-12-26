@@ -1,0 +1,107 @@
+# Index lines the vote leaves open
+
+Each is read on the scan; the reading goes into proofreading/index.md.
+
+- 657:0 `INI` — too few readings: INI
+- 657:4 `378` — 378: 378 2 / 375 1
+- 657:6 `'Äbaissement du niveau mentale':` — before 6: : 4 / ∅ 3
+- 657:52 `153, 154, Ібо, 161, 575` — І54: 154 3 / I54 2 / І54 1 / 160 1; Ібо: Ібо 3 / 160 3 / 161 1; І61: 161 3 / ІбІ 2 / І61 1 / ∅ 1
+- 657:53 `)EX` — too few readings: )EX
+- 657:63 `Affect, definition of : 522, 544` — Attect: Affect 4 / Attect 3
+- 658:0 `630 INDEX` — not in the scan's Vision reading: 630 INDEX 2
+- 658:21 `Archetype : 211, 296, 378, 380, 390,` — :: : 3 / ∅ 2 / . 2
+- 658:28 `,, as-determined course : 508` — before 1: ∅ 3 / law 3 / taw 1
+- 658:44 `Aryaman : 260` — :: : 3 / . 3 / ∅ 1
+- 659:105 `,, -education, our belief in` — before 5: in 4 / ∅ 3
+- 660:69 `Compulsion as : 525` — asarchaicsymptom: as 3 / asarchaicsymptom 2 / ∅ 2
+- 660:114 `400` — not in the scan's Vision reading: 400 2
+- 662:13 `Écrasez l' : 230, 236` — l: l 3 / Vinfame 3 / linfame 1; infame: ∅ 4 / infame 3
+- 662:75 `381` — not in the scan's Vision reading: 381 2
+- 662:82 `232, 234, 235, 323, 417, 419` — not in the scan's Vision reading: 232, 234, 235, 323, 417, 419 2
+- 662:95 `»` — .: » 2 / . 1; .: ∅ 2 / . 1
+- 662:97 `»` — .: » 2 / . 1; .: ∅ 2 / . 1
+- 662:107 `'Esprit de l'escalier' quality of` — escalier: escalier 4 / ∅ 3
+- 662:108 `602` — not in the scan's Vision reading: 602 2
+- 663:34 `44` — not in the scan's Vision reading: 44 2
+- 663:107 `Feeling r cessp{43` — Feeling: Feeling 2 / ' 1; r: r 1 / Eeeling 1 / as 1; cessp: cessp 1 / as 1 / process 1; {: { 1 / process 1 / : 1; 43: 43 1 / : 1 / 543 1; before 5: ∅ 2 / 543 1
+- 663:108 `,, concept of : 519` — before 0: ∅ 4 / Feeling ' , 3
+- 663:109 `aS process : 543` — not in the scan's Vision reading: aS process : 543 2 / as process• 543 1 / as process : 543 1
+- 664:39 `wneamses e macte : 333` — too few readings: wneamses e macte : 333
+- 664:43 `Form and name as two monsters or` — or: or 4 / ∅ 3
+- 664:44 `Une mystique moderne : 333` — not in the scan's Vision reading: Une mystique moderne : 333 1 / une mystique moderne : 333 1
+- 664:73 `537, 539, 584, 585, 598, боб,` — боб: боб 3 / 606 3 / ∅ 1
+- 664:75 `1` — not in the scan's Vision reading: 1 2
+- 664:105 `571` — before 0: ∅ 3 / 126 , 2
+- 665:16 `307` — 307: 307 2 / 397 1; before 1: ∅ 2 / , 1
+- 665:27 `,, as psychological function of` — before 3: of 4 / ∅ 3
+- 665:63 `pe` — not in the scan's Vision reading: pe 2
+- 665:102 `Hhint anPato dt (Spristoti) : 272,` — too few readings: Hhint anPato dt (Spristoti) : 272,
+- 665:104 `on Plato and Aristotle : 9` — not in the scan's Vision reading: on Plato and Aristotle : 9 2
+- 665:105 `-heit and "-keit' (Spitteler) : 212,` — not in the scan's Vision reading: -heit and "-keit' (Spitteler) : 212, 1 / -heit' and -keit' (Spitteler) : 212, 1 / -heit' and '-keit' (Spitteler) : 212, 1 / '-heit' and -keit' (Spitteler) : 212, 1
+- 665:112 `Athene` — not in the scan's Vision reading: Athene 2
+- 666:8 `Hiphil-Hophal, the high-priest : 329,` — 329: 329 4 / ∅ 3; ,: , 4 / ∅ 3
+- 666:9 `332` — not in the scan's Vision reading: 332 2
+- 666:10 `Historical factor, a vital need : 423` — 423: 423 4 / ∅ 3
+- 666:41 `xaa abbtra ag 3z, 59, 393.` — too few readings: xaa abbtra ag 3z, 59, 393.
+- 666:52 `380, 386, 394, 395, 482` — 482: 482 4 / 48г 3
+- 666:66 `329, 168` — not in the scan's Vision reading: 329, 168 2
+- 666:97 `.` — .: . 1 / , 1 / » 1; .: ∅ 2 / . 1
+- 667:32 `535` — not in the scan's Vision reading: 535 2
+- 667:71 `,, personality opposed to outer` — :: ∅ 4 / : 3
+- 667:74 `individual` — not in the scan's Vision reading: individual 2
+- 668:23 `,, feeling counterbalanced by` — by: by 4 / ∅ 3
+- 668:37 `5°7` — not in the scan's Vision reading: 5°7 1 / 5<>7 1
+- 668:43 `,, mentality : 351, 357, 405,` — 405: 405 4 / ∅ 3; ,: , 4 / ∅ 3
+- 668:51 `503.` — not in the scan's Vision reading: 503. 1 / 503 1
+- 668:62 `,, Type, general attitude of` — Тyре: Type 2 / 404 2 / Тyре 1 / Typе 1 / ; 1
+- 668:83 `,, psychology, unconscious atti-` — atti: atti 4 / att1 3
+- 668:93 `568` — not in the scan's Vision reading: 568 2
+- 668:95 `568` — not in the scan's Vision reading: 568 2
+- 669:42 `Jeremiah : 71` — Jeremiah: Jeremiah 3 / Jevemiah 3 / Jeremian 1
+- 669:44 `Jesus and Satan (symbol-forming` — Tesus: Jesus 4 / Tesus 3
+- 669:65 `Julian the Apostate's discourse upon` — discourse: discourse 3 / discourss 3 / discouras 1
+- 669:97 `the : 229, 236` — ,: , 4 / . 3
+- 670:0 `642 INDEX` — not in the scan's Vision reading: 642 INDEX 2
+- 670:14 `NÍкVOr : 289` — NÍкVOr: NIкVOr 1 / NIKvOr 1 / XIkvov 1 / Nkvov 1 / ЛIкvо 1 / Aikvoy 1 / NIKVO 1
+- 670:100 `538` — not in the scan's Vision reading: 538 2
+- 670:110 `theus : 216, 217, 223` — 210: 216 3 / 210 2 / e216 1 / 25G 1
+- 671:5 `: 396` — not in the scan's Vision reading: : 396 2
+- 671:31 `Mühler, Max : 248` — Mühler: Muhler 4 / Miihler 3
+- 672:0 `644 INDEX` — not in the scan's Vision reading: 644 INDEX 2
+- 672:22 `Ontological proof : 54` — proot: proof 4 / proot 3
+- 672:82 `Perseveration phenomena . 338` — :: . 4 / : 3
+- 672:100 `as opposed :` — not in the scan's Vision reading: as opposed : 2
+- 672:113 `energic transformations :` — transformations: transformations 3 / transfc 2 / transfagymations 1 / transfosmations 1
+- 672:116 `262` — not in the scan's Vision reading: 262 2
+- 673:12 `.` — .: . 1 / , 1 / » 1; .: ∅ 2 / . 1
+- 673:19 `of : 575: 576, 578, 580` — :: : 3 / ; 2 / , 2
+- 673:59 `LLL` — too few readings: LLL
+- 673:75 `,, ..` — .: . 1 / , 1 / » 1; .: . 1 / ∅ 1 / ” 1
+- 674:0 `646 INDEX` — not in the scan's Vision reading: 646 INDEX 2
+- 674:2 `Primum in mundo fecit deus tim-` — trm: tim 3 / trm 2 / tam 1 / ∅ 1
+- 674:101 `Pushan=Savitir, sun : 248` — Savitir: Savitir 2 / Savitiv 2 / Savitiy 2 / Savitwv 1
+- 674:105 `tional types : 470, 471` — .: ∅ 4 / . 3
+- 675:12 `Ratramnus : 34` — 34: 34 3 / 3 2 / ∅ 2
+- 675:41 `5II et seq.` — 51I: 5II 3 / 511 3 / 51I 1
+- 675:73 `,, method : 78, 312, 313, ,` — 530: ∅ 3 / 536 2 / 530 1; ,: , 3 / ∅ 3
+- 675:74 `537, 538, 577, 578, 584` — ,: , 3 / . 3
+- 676:3 `Brühl) : 530` — Brühl: Bruhl 4 / Briihl 3
+- 676:42 `..` — too few readings: .. / ,
+- 676:54 `267` — 267: 267 3 / 2 2 / 207 1
+- 677:29 `.` — .: . 1 / » 1 / ( 1 / ) 1; .: ∅ 2 / . 1 / » 1
+- 677:47 `..` — too few readings: .. / »
+- 677:101 `'Simulation dans le caractère' : 213` — caractère: caractere 3 / cavacteve 2 / cavactere 1 / caracteve 1
+- 678:0 `650 INDEX` — not in the scan's Vision reading: 650 INDEX 2
+- 678:68 `Stoic concept, eiuapuévn : 32, 261` — eiuapuéun: eiuapuevn 2 / eiuapueun 1 / el 1 / eivapuevyn 1 / eiuapudvyn 1 / eiuapuern 1
+- 678:90 `,, factor, as firmly established` — tactor: factor 4 / tactor 3
+- 679:37 `293, 295, 296, 605, 606, 607` — 6об: 606 4 / 6об 3
+- 680:111 `, expres-` — not in the scan's Vision reading: , expres- 2
+- 681:15 `Universality of the types : 413` — 413: 413 4 / 4 3
+- 681:28 `Igo` — too few readings: Igo
+- 681:32 `sapientia : 290` — sapientra: sapientia 3 / sapienti 2 / sapientra 1 / sapientice 1
+- 681:100 `Wonder-child : 221, 320, 323, 332` — not in the scan's Vision reading: Wonder-child : 221, 320, 323, 332 2
+- 681:103 `284` — not in the scan's Vision reading: 284 2
+- 681:105 `507` — not in the scan's Vision reading: 507 2 / 5°07 1
+- 681:113 `Lebensgenusses : 458` — Lebensgenusses: Lebensgenusses 3 / Lehensgenusses 3 / Tehensgenusses 1
+- 682:8 `Yang and Yin, Taoistic pair` — of: ∅ 4 / of 3
+- 682:20 `of Gross : 337` — before 0: of 4 / ∅ 3

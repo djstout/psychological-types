@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/*.tmp.epub
+# Full-resolution page images of the scans (over GitHub's file limit), from the Internet Archive items' _jp2.zip.
+# Used for the Vision readings, crops and italics.
+original/*page images.zip
+original/pages/
+original/witnesses/*_jp2.zip
+
+# The typeset PDF and the Kindle MOBI, rebuilt from the EPUB
+build/*.pdf
+build/*.mobi
+
+# Logs of the long reading runs
+build/*.log
