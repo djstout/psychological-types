@@ -52,4 +52,8 @@ only), and the *Critique of Pure Reason* index tools for the two-column index, l
   a capital, italics marked with `*`. Eight misprints of the index are corrected and listed in
   proofreading/index-misprints.tsv (Mühler for Müller twice, Nartorp, Sehiller, Teachcr, and three of punctuation).
   build_epub.py's index_entries() makes 1,925 entries of it (1,073 main), sub-entries indented, page numbers linked.
-- **Next:** layout (headings, notes, verse, the hand-set passages), italics, build, release files.
+- **Built (26 Dec 2026).** Layout, 307 notes, italics (1,432 phrases), the Definitions' terms in bold, the
+  Silesius poem and James's table set by hand, ten misreadings and four misprints corrected. check_epub and EPUBCheck
+  clean; PDF 702 pages. Release notes: docs/release-1.0.md.
+- **Next:** create djstout/psychological-types (public), push, `make_release.py docs/release-1.0.md`, then the site,
+  the library, the Kindle and both catalogs.
